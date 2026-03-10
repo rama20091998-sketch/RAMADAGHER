@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Loving Homes</title>
+    <link rel="icon" type="image/png" href="images/شعار لوفينغ هومز.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="main-header glass">
+        <nav class="main-nav">
+            <div class="logo-container">
+                <img src="images/شعار لوفينغ هومز.png" alt="Logo" class="logo-img">
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-btn" data-i18n="nav_home">الصفحة الرئيسية</a>
+                <a href="about.html" class="nav-btn" data-i18n="nav_about">من نحن</a>
+                <a href="services.html" class="nav-btn" data-i18n="nav_services">خدماتنا</a>
+                <a href="facilities.html" class="nav-btn" data-i18n="nav_facilities">المرافق</a>
+                <a href="packages.html" class="nav-btn active" data-i18n="nav_packages">الحزم</a>
+                <a href="products.html" class="nav-btn" data-i18n="nav_products">المنتجات</a>
+                <a href="care-tips.html" class="nav-btn" data-i18n="nav_tips">نصائح العناية</a>
+                <a href="contact.html" class="nav-btn" data-i18n="nav_contact">تواصل معنا</a>
+            </div>
+            <div class="controls">
+                <button id="theme-toggle" class="control-btn"><i class="fas fa-moon"></i></button>
+                <button id="lang-toggle" class="control-btn lang-btn">EN</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2 class="section-title" data-i18n="nav_packages"><img src="images/شعار لوفينغ هومز.png" alt="Logo"
+                class="title-logo">حزم الرعاية</h2>
+
+        <div class="grid">
+            <!-- Premium -->
+            <div class="card glass" style="border-top: 5px solid var(--accent); transform: scale(1.05); z-index: 10;">
+                <i class="fas fa-crown" style="color: var(--accent);"></i>
+                <h3 data-i18n="package_premium">المميزة (Premium)</h3>
+                <p data-i18n="package_premium_desc">الراحة القصوى والاهتمام الفائق بكل احتياجات كلبك.</p>
+                <ul style="text-align: right; margin: 20px 0; list-style: none; padding-right: 0;">
+                    <li style="margin-bottom: 10px;"><i class="fas fa-check-circle"
+                            style="color: var(--primary-light); font-size: 1rem; margin-bottom: 0; display: inline; margin-left: 8px;"></i>
+                        المشي أربعة مرات/ ممارسة أربعة أنشطة يومياً</li>
+                    <li style="margin-bottom: 10px;"><i class="fas fa-check-circle"
+                            style="color: var(--primary-light); font-size: 1rem; margin-bottom: 0; display: inline; margin-left: 8px;"></i>
+                        مساحة عشب خاصة</li>
+                    <li style="margin-bottom: 10px;"><i class="fas fa-check-circle"
+                            style="color: var(--primary-light); font-size: 1rem; margin-bottom: 0; display: inline; margin-left: 8px;"></i>
+                        تحديثات/ صور اليومية</li>
+                    <li style="margin-bottom: 10px;"><i class="fas fa-check-circle"
+                            style="color: var(--primary-light); font-size: 1rem; margin-bottom: 0; display: inline; margin-left: 8px;"></i>
+                        مكافآت (على النحو المتفق عليه)</li>
+                </ul>
+                <button class="btn-submit" data-i18n="hero_cta">اختر الحزمة</button>
+            </div>
+
+            <!-- Classic -->
+            <div class="card glass" style="border-top: 5px solid var(--primary-light);">
+                <i class="fas fa-star" style="color: var(--primary-light);"></i>
+                <h3 data-i18n="package_classic">الكلاسيكية (Classic)</h3>
+                <p data-i18n="package_classic_desc">خيارنا الأكثر شعبية للرعاية اليومية الممتازة.</p>
+                <ul style="text-align: right; margin: 20px 0; list-style: none; padding-right: 0;">
+                    <li style="margin-bottom: 10px;"><i class="fas fa-check-circle"
+                            style="color: var(--primary-light); font-size: 1rem; margin-bottom: 0; display: inline; margin-left: 8px;"></i>
+                        المشي ثلاثة مرات/ ثلاثة أنشطة يومياً</li>
+                    <li style="margin-bottom: 10px;"><i class="fas fa-check-circle"
+                            style="color: var(--primary-light); font-size: 1rem; margin-bottom: 0; display: inline; margin-left: 8px;"></i>
+                        حظيرة لعب داخلية</li>
+                    <li style="margin-bottom: 10px;"><i class="fas fa-check-circle"
+                            style="color: var(--primary-light); font-size: 1rem; margin-bottom: 0; display: inline; margin-left: 8px;"></i>
+                        منطقة للاسترخاء</li>
+                    <li style="margin-bottom: 10px;"><i class="fas fa-check-circle"
+                            style="color: var(--primary-light); font-size: 1rem; margin-bottom: 0; display: inline; margin-left: 8px;"></i>
+                        جلسة حلاقة وتنظيف</li>
+                </ul>
+                <button class="btn-submit" data-i18n="hero_cta">اختر الحزمة</button>
+            </div>
+
+            <!-- Daily -->
+            <div class="card glass" style="border-top: 5px solid var(--primary-dark);">
+                <i class="fas fa-sun" style="color: #fbc02d;"></i>
+                <h3 data-i18n="package_daily">اليوم (Daily)</h3>
+                <p data-i18n="package_daily_desc">مثالية لجلسات اللعب والنشاط الصباحي.</p>
+                <ul style="text-align: right; margin: 20px 0; list-style: none; padding-right: 0;">
+                    <li style="margin-bottom: 10px;"><i class="fas fa-check-circle"
+                            style="color: var(--primary-light); font-size: 1rem; margin-bottom: 0; display: inline; margin-left: 8px;"></i>
+                        المشي مرتين يومياً</li>
+                    <li style="margin-bottom: 10px;"><i class="fas fa-check-circle"
+                            style="color: var(--primary-light); font-size: 1rem; margin-bottom: 0; display: inline; margin-left: 8px;"></i>
+                        منطقة لعب خارجية</li>
+                    <li style="margin-bottom: 10px;"><i class="fas fa-check-circle"
+                            style="color: var(--primary-light); font-size: 1rem; margin-bottom: 0; display: inline; margin-left: 8px;"></i>
+                        مسار الرشاقة</li>
+                    <li style="margin-bottom: 10px;"><i class="fas fa-check-circle"
+                            style="color: var(--primary-light); font-size: 1rem; margin-bottom: 0; display: inline; margin-left: 8px;"></i>
+                        حفر حفرة في الرمل</li>
+                </ul>
+                <button class="btn-submit" data-i18n="hero_cta">اختر الحزمة</button>
+            </div>
+        </div>
+
+        <div class="card glass" style="margin-top: 40px; text-align: center; border: 2px dashed var(--accent);">
+            <p data-i18n="package_custom_note" style="font-weight: 500; font-size: 1.1rem;"></p>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div>
+                <h3>Loving Homes</h3>
+                <p data-i18n="about_p1">نحن فريق شغوف يهتم بعالم الكلاب ورعايتها.</p>
+            </div>
+            <div>
+                <h3 data-i18n="nav_contact">تواصل معنا</h3>
+                <p>Email: info@lovinghomes.com</p>
+                <p>Phone: +966 500 000 000</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="footer_rights">جميع الحقوق محفوظة © 2026 لوفينغ هومز</p>
+        </div>
+    </footer>
+
+    <script src="js/translations.js"></script>
+    <script src="js/config.js"></script>
+</body>
+
+</html>

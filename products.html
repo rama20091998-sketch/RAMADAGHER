@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Loving Homes</title>
+    <link rel="icon" type="image/png" href="images/شعار لوفينغ هومز.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="main-header glass">
+        <nav class="main-nav">
+            <div class="logo-container">
+                <img src="images/شعار لوفينغ هومز.png" alt="Logo" class="logo-img">
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-btn" data-i18n="nav_home">الصفحة الرئيسية</a>
+                <a href="about.html" class="nav-btn" data-i18n="nav_about">من نحن</a>
+                <a href="services.html" class="nav-btn" data-i18n="nav_services">خدماتنا</a>
+                <a href="facilities.html" class="nav-btn" data-i18n="nav_facilities">المرافق</a>
+                <a href="packages.html" class="nav-btn" data-i18n="nav_packages">الحزم</a>
+                <a href="products.html" class="nav-btn active" data-i18n="nav_products">المنتجات</a>
+                <a href="care-tips.html" class="nav-btn" data-i18n="nav_tips">نصائح العناية</a>
+                <a href="contact.html" class="nav-btn" data-i18n="nav_contact">تواصل معنا</a>
+            </div>
+            <div class="controls">
+                <button id="theme-toggle" class="control-btn"><i class="fas fa-moon"></i></button>
+                <button id="lang-toggle" class="control-btn lang-btn">EN</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2 class="section-title" data-i18n="nav_products"><img src="images/شعار لوفينغ هومز.png" alt="Logo"
+                class="title-logo">منتجاتنا المختارة</h2>
+
+        <div class="grid">
+            <div class="card glass">
+                <i class="fas fa-bone"></i>
+                <h3 data-i18n="product_food">طعام كلاب جاف</h3>
+                <p data-i18n="product_food_desc">غني بالبروتينات والفيتامينات الضرورية لنمو صحي وزيادة نشاط كلبك.</p>
+                <div style="font-size: 1.5rem; font-weight: bold; margin: 15px 0; color: var(--primary);">85 <span
+                        data-i18n="product_price_suffix">دينار</span></div>
+                <button class="btn-submit" data-i18n="product_add_to_cart">أضف للسلة</button>
+            </div>
+            <div class="card glass">
+                <i class="fas fa-baseball-ball"></i>
+                <h3 data-i18n="product_toys">ألعاب تفاعلية</h3>
+                <p data-i18n="product_toys_desc">مجموعة من الألعاب التي تساعد على تنمية ذكاء الكلب وتقليل التوتر.</p>
+                <div style="font-size: 1.5rem; font-weight: bold; margin: 15px 0; color: var(--primary);">45 <span
+                        data-i18n="product_price_suffix">دينار</span></div>
+                <button class="btn-submit" data-i18n="product_add_to_cart">أضف للسلة</button>
+            </div>
+            <div class="card glass">
+                <i class="fas fa-couch"></i>
+                <h3 data-i18n="product_bed">سرير مريح</h3>
+                <p data-i18n="product_bed_desc">سرير طبي مصمم لتوفير أقصى درجات الراحة لمفاصل الكلب أثناء النوم.</p>
+                <div style="font-size: 1.5rem; font-weight: bold; margin: 15px 0; color: var(--primary);">120 <span
+                        data-i18n="product_price_suffix">دينار</span></div>
+                <button class="btn-submit" data-i18n="product_add_to_cart">أضف للسلة</button>
+            </div>
+            <div class="card glass">
+                <i class="fas fa-spray-can"></i>
+                <h3 data-i18n="product_shampoo">شامبو علاجي</h3>
+                <p data-i18n="product_shampoo_desc">شامبو بمكونات طبيعية بالكامل للحفاظ على فرو ناعم وبشرة صحية.</p>
+                <div style="font-size: 1.5rem; font-weight: bold; margin: 15px 0; color: var(--primary);">55 <span
+                        data-i18n="product_price_suffix">دينار</span></div>
+                <button class="btn-submit" data-i18n="product_add_to_cart">أضف للسلة</button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div>
+                <h3>Loving Homes</h3>
+                <p data-i18n="about_p1">نحن فريق شغوف يهتم بعالم الكلاب ورعايتها.</p>
+            </div>
+            <div>
+                <h3 data-i18n="nav_contact">تواصل معنا</h3>
+                <p>Email: info@lovinghomes.com</p>
+                <p>Phone: +966 500 000 000</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="footer_rights">جميع الحقوق محفوظة © 2026 لوفينغ هومز</p>
+        </div>
+    </footer>
+
+    <script src="js/translations.js"></script>
+    <script src="js/config.js"></script>
+</body>
+
+</html>

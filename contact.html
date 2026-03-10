@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Loving Homes</title>
+    <link rel="icon" type="image/png" href="images/شعار لوفينغ هومز.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="main-header glass">
+        <nav class="main-nav">
+            <div class="logo-container">
+                <img src="images/شعار لوفينغ هومز.png" alt="Logo" class="logo-img">
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-btn" data-i18n="nav_home">الصفحة الرئيسية</a>
+                <a href="about.html" class="nav-btn" data-i18n="nav_about">من نحن</a>
+                <a href="services.html" class="nav-btn" data-i18n="nav_services">خدماتنا</a>
+                <a href="facilities.html" class="nav-btn" data-i18n="nav_facilities">المرافق</a>
+                <a href="packages.html" class="nav-btn" data-i18n="nav_packages">الحزم</a>
+                <a href="products.html" class="nav-btn" data-i18n="nav_products">المنتجات</a>
+                <a href="care-tips.html" class="nav-btn" data-i18n="nav_tips">نصائح العناية</a>
+                <a href="contact.html" class="nav-btn active" data-i18n="nav_contact">تواصل معنا</a>
+            </div>
+            <div class="controls">
+                <button id="theme-toggle" class="control-btn"><i class="fas fa-moon"></i></button>
+                <button id="lang-toggle" class="control-btn lang-btn">EN</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2 class="section-title" data-i18n="contact_title"><img src="images/شعار لوفينغ هومز.png" alt="Logo"
+                class="title-logo">تواصل معنا</h2>
+
+        <div class="grid" style="margin-bottom: 50px;">
+            <div class="card glass">
+                <i class="fas fa-phone"></i>
+                <h3 data-i18n="nav_contact">اتصل بنا</h3>
+                <p>+966 500 000 000</p>
+            </div>
+            <div class="card glass">
+                <i class="fas fa-envelope"></i>
+                <h3 data-i18n="nav_products">البريد الإلكتروني</h3>
+                <p>info@lovinghomes.com</p>
+            </div>
+        </div>
+
+        <div id="status-message" class="card glass"
+            style="display: none; margin-bottom: 30px; padding: 20px; text-align: center; font-weight: bold;"></div>
+
+        <form id="contact-form" class="contact-form glass">
+            <div class="form-group">
+                <label data-i18n="contact_name">الاسم الكامل</label>
+                <input type="text" id="name" data-i18n="contact_name" placeholder="أدخل اسمك">
+                <span class="error-msg" id="name-error"></span>
+            </div>
+            <div class="form-group">
+                <label data-i18n="contact_email">البريد الإلكتروني</label>
+                <input type="email" id="email" data-i18n="contact_email" placeholder="email@example.com">
+                <span class="error-msg" id="email-error"></span>
+            </div>
+            <div class="form-group">
+                <label data-i18n="contact_phone">رقم الهاتف</label>
+                <input type="tel" id="phone" data-i18n="contact_phone" placeholder="05XXXXXXXX">
+                <span class="error-msg" id="phone-error"></span>
+            </div>
+            <div class="form-group">
+                <label data-i18n="contact_message">رسالتك</label>
+                <textarea rows="5" id="message" data-i18n="contact_message"
+                    placeholder="كيف يمكننا مساعدتك؟"></textarea>
+                <span class="error-msg" id="message-error"></span>
+            </div>
+            <button type="submit" class="btn-submit" data-i18n="contact_submit">إرسال الرسالة</button>
+        </form>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div>
+                <h3>Loving Homes</h3>
+                <p data-i18n="about_p1">نحن فريق شغوف يهتم بعالم الكلاب ورعايتها.</p>
+            </div>
+            <div>
+                <h3 data-i18n="nav_contact">تواصل معنا</h3>
+                <p>Email: info@lovinghomes.com</p>
+                <p>Phone: +966 500 000 000</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="footer_rights">جميع الحقوق محفوظة © 2026 لوفينغ هومز</p>
+        </div>
+    </footer>
+
+    <script src="js/translations.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/contact-validation.js"></script>
+</body>
+
+</html>
